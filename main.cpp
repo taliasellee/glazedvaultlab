@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void cube_value() {
-    int x = 7;
-    int cube = x * x * x;
-    (void)cube;
-}
-
 void binomial_small() {
     int n = 6, k = 2;
     int result = 1;
@@ -30,15 +24,16 @@ void parity_count() {
 }
 
 extern "C" int frost_delta();
-extern "C" void placid_marble();
-extern "C" void gentle_quartz();
+extern "C" void swift_ripple();
+extern "C" void quiet_meadow();
+extern "C" void noble_summit();
 
 int main() {
-    cube_value();
     binomial_small();
     sum_range();
     parity_count();
-    placid_marble();
-    gentle_quartz();
+    swift_ripple();
+    quiet_meadow();
+    noble_summit();
     return frost_delta();
 }
